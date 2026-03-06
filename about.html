@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>HEISSHUNGER | Seite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --orange: #FF7A00; --dark: #080808; }
+        body { background: #080808; color: white; font-family: 'Nunito Sans'; }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        nav { width: 100%; height: 80px; padding: 0 50px; display: flex; align-items: center; justify-content: space-between; z-index: 100; }
+        .logo-img { height: 60px; width: auto; object-fit: contain; }
+        .nav-link { font-weight: 800; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.15em; transition: color 0.3s ease; }
+        .nav-link:hover { color: var(--orange); }
+    </style>
+</head>
+<body>
+    <nav class="fixed top-0 left-0 glass border-b border-white/5">
+        <div class="flex items-center gap-4">
+            <a href="index.html" class="flex items-center gap-4">
+                <img src="logo.png" alt="Logo" class="logo-img">
+                <span class="text-2xl font-black uppercase italic tracking-tighter"></span>
+            </a>
+        </div>
+        <div class="hidden md:flex items-center gap-10 absolute left-1/2 -translate-x-1/2">
+            <a href="about.html" class="nav-link">About</a>
+            <a href="quality.html" class="nav-link">Qualität</a>
+            <a href="contact.html" class="nav-link">Kontakt</a>
+        </div>
+        <div class="flex items-center"></div>
+    </nav>
+
+    <main class="pt-40 px-10 container mx-auto text-center">
+        <h1 class="text-7xl font-black italic uppercase text-[#FF7A00]">Hier steht dein Inhalt</h1>
+        <p class="mt-10 text-gray-400 max-w-2xl mx-auto uppercase tracking-widest leading-relaxed">
+            Hier fügst du den Text für deine jeweilige Seite ein.
+        </p>
+    </main>
+</body>
+</html>
